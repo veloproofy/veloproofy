@@ -5,8 +5,8 @@
 
 Highlight Skills  <br />
  🎓 Ethereum, BSC, Base, Polygon, Polkadot, Solana, Sui, Aptos, Terra, Stacks, Matic... <br />
- 🎓 CW20, CW721, ERC20, ERC721, ERC777, ERC1155, ERC4337, BEP20... <br />
- 🎓 Solidity, Rust(CosmWasm, Substrate), Go, Clarity, Move, ethers.js, web3.js, Terra.js... <br />
+ 🎓 CW20, CW721, SPL, ERC20, ERC721, ERC777, ERC1155, ERC4337, BEP20... <br />
+ 🎓 Solidity, Rust(Solana, CosmWasm, Substrate), Go, Clarity, Move, ethers.js, web3.js, Terra.js... <br />
  🎓 React, Next.js, Vue, Angular for frontend    <br />
  🎓 Node.js, Python/Django, Go, Rust, Ruby, C#/ASP.NET Core for backend  <br />
 
